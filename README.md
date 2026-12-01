@@ -21,7 +21,7 @@ Note: the source documentation lists smoker as 1 = Smoker / 2 = Non-smoker, but 
 ## Data Cleaning
 
 - Loaded with no header row and "?" used as the missing-value marker
-- Removed 1,424 duplicate rows out of 2,772 total records
+- Removed duplicate rows
 - Imputed 4 missing age values using the column mean
 - Imputed 7 missing smoker values using the mode
 - Rounded charges to 2 decimal places
